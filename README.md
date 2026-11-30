@@ -12,6 +12,13 @@ O Portal FUNSAÚDE reúne em uma única página os principais atalhos utilizados
 
 As versões estão listadas da mais recente para a mais antiga. Os horários correspondem ao commit associado a cada versão, convertidos para o horário local de Campo Grande/MS (UTC−4).
 
+### [3.2.6] - 2026-11-30 às 15:10 ([commit](https://github.com/luanfsp/links-funsaude/commit/e2925e33f1eb19f5e849ddc4f3613622bb35eb42))
+
+- Substituídos os favicons dos atalhos por ícones vetoriais Font Awesome.
+- Definido um ícone específico para cada serviço: documentos, calculadora, exames, prefeitura, câmara, diário oficial e telefone.
+- Mantida a estrutura dos atalhos, os endereços e as funcionalidades existentes.
+- Atualizada a versão no rodapé e nos metadados do site.
+
 ### [3.2.4] - 2026-11-30 às 14:55 ([commit](https://github.com/luanfsp/links-funsaude/commit/ed692c0a587c8c200c869b5e71f6c2f2e1faedcf))
 
 - Suavizados os títulos de seção, como “Acesso rápido”, “Sistemas” e “Institucional”, usando Inter em peso 500.
