@@ -12,6 +12,13 @@ O Portal FUNSAÚDE reúne em uma única página os principais atalhos utilizados
 
 As versões estão listadas da mais recente para a mais antiga. Os horários correspondem ao commit associado a cada versão, convertidos para o horário local de Campo Grande/MS (UTC−4).
 
+### [3.2.4] - 2026-11-30 às 14:55 ([commit](https://github.com/luanfsp/links-funsaude/commit/ed692c0a587c8c200c869b5e71f6c2f2e1faedcf))
+
+- Suavizados os títulos de seção, como “Acesso rápido”, “Sistemas” e “Institucional”, usando Inter em peso 500.
+- Ajustados os nomes dos serviços, como “FlowDocs”, para manter a mesma hierarquia visual sem o excesso de espessura.
+- Mantida a fonte Gasoek One exclusivamente no nome FUNSAUDE.
+- Atualizada a versão no rodapé e nos metadados do site.
+
 ### [3.2.3] - 2026-11-30 às 14:47 ([commit](https://github.com/luanfsp/links-funsaude/commit/86086473620eaa54c0182c0db7d917274bce4a04))
 
 - Corrigida a tipografia geral do portal: Gasoek One agora é aplicada somente ao nome FUNSAUDE.
