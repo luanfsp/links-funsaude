@@ -40,3 +40,12 @@
   font-family: var(--font);
   font-weight: 500;
 }
+
+
+/* Ícones dos serviços: Font Awesome Free, substituindo os favicons dos sites. */
+.service-favicon .fa-icon {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 15px;
+  line-height: 1;
+}
