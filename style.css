@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Gasoek+One&family=Inter:wght@400;500;600;700;800&display=swap');
-:root{color-scheme:light;--bg:#f7f7f5;--panel:#fff;--ink:#171717;--muted:#777873;--line:#e7e7e2;--accent:#2025a8;--soft:#f0f1ff;--sidebar:320px;--font:'Inter',sans-serif;--display:'Gasoek One','Inter',sans-serif}
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:light;--bg:#f7f7f5;--panel:#fff;--ink:#171717;--muted:#777873;--line:#e7e7e2;--accent:#2025a8;--soft:#f0f1ff;--sidebar:320px;--font:'Inter',sans-serif;--display:'Archivo Black','Inter',sans-serif}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#151615;--panel:#1c1d1b;--ink:#f0f0eb;--muted:#a1a29b;--line:#343530;--accent:#a8adff;--soft:#292b42}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
 .sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar);padding:34px 30px 24px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}
@@ -20,22 +20,19 @@
 /* Link externo de ramais na navegação lateral */
 .nav-external{text-decoration:none}.nav-external .nav-count{font-size:12px}
 
-/* Marca FUNSAÚDE em destaque, inspirada na tipografia pesada da referência Alara */
-.brand strong,
-.mobile-brand strong {
-  font-family: 'Gasoek One', 'Inter', sans-serif;
-  font-weight: 400;
-  letter-spacing: -0.055em;
-}
-@media (max-width: 700px) {
-  .mobile-brand { gap: 10px; }
-  .mobile-brand img { width: 34px; height: 35px; flex: 0 0 34px; }
-}
 
-/* Marca tipográfica simplificada: somente FUNSAUDE */
-.sidebar-intro { display: none; }
 .brand strong, .mobile-brand strong {
   font-family: 'Gasoek One', 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+
+/* Gasoek One é exclusiva do nome FUNSAUDE. Todo o restante mantém a tipografia original. */
+.brand strong,
+.mobile-brand strong {
+  font-family: 'Gasoek One', sans-serif;
   font-weight: 400;
   letter-spacing: -0.035em;
   text-transform: uppercase;
