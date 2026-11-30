@@ -1,9 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-:root{color-scheme:light;--bg:#f7f7f5;--panel:#fff;--ink:#171717;--muted:#777873;--line:#e7e7e2;--accent:#2025a8;--soft:#f0f1ff;--sidebar:320px;--font:'Inter',sans-serif;--display:'GT Walsheim','Walsheim','Inter',sans-serif}
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:light;--bg:#f7f7f5;--panel:#fff;--ink:#171717;--muted:#777873;--line:#e7e7e2;--accent:#2025a8;--soft:#f0f1ff;--sidebar:320px;--font:'Inter',sans-serif;--display:'Archivo Black','Inter',sans-serif}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#151615;--panel:#1c1d1b;--ink:#f0f0eb;--muted:#a1a29b;--line:#343530;--accent:#a8adff;--soft:#292b42}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
 .sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar);padding:34px 30px 24px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink);width:max-content}.brand img{width:49px;height:55px;object-fit:contain;display:block}.brand span{display:flex;flex-direction:column;gap:3px}.brand small{font-size:9px;letter-spacing:.16em;color:var(--muted);font-weight:700}.brand strong{font:800 17px var(--display);letter-spacing:-.06em}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink);width:max-content}.brand img{width:48px;height:49px;object-fit:contain;display:block;flex:0 0 48px;border-radius:7px}
+.brand span{display:flex;flex-direction:column;gap:4px;min-width:0}
+.brand small{font-size:8px;letter-spacing:.18em;color:var(--muted);font-weight:700;order:2}
+.brand strong{font:400 clamp(25px,2.35vw,32px)/.95 var(--display);letter-spacing:-.055em;white-space:nowrap;order:1}
 .sidebar-intro{margin-top:74px}.eyebrow,.nav-label{font-size:9px;font-weight:700;letter-spacing:.17em;color:var(--muted)}.sidebar-intro h1{font:600 34px/1.08 var(--display);letter-spacing:-.07em;margin:14px 0 12px}.sidebar-intro p{max-width:230px;color:var(--muted);font-size:12px;line-height:1.7;margin:0}
 .side-nav{display:flex;flex-direction:column;gap:5px;margin-top:54px}.side-nav .nav-label{margin:0 0 10px 12px}.nav-link{width:100%;border:0;background:transparent;color:var(--muted);font:500 12px var(--font);display:flex;align-items:center;gap:12px;padding:11px 12px;text-align:left;border-radius:7px;cursor:pointer;transition:.18s}.nav-link:hover,.nav-link.active{background:var(--soft);color:var(--ink)}.nav-link.active{font-weight:700}.nav-symbol{width:17px;font-size:17px;text-align:center;color:var(--accent)}.nav-count{margin-left:auto;font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums}
 .sidebar-bottom{margin-top:auto}.time-card{border-top:1px solid var(--line);padding:19px 0 17px;display:flex;flex-direction:column;gap:5px}.time-card strong{font:600 27px var(--display);letter-spacing:-.06em;font-variant-numeric:tabular-nums}.time-card>span:last-child{font-size:10px;color:var(--muted);text-transform:capitalize}.sidebar-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 0;border-top:1px solid var(--line);font-size:9px;color:var(--muted)}.theme-toggle{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:5px;padding:7px 9px;font:500 10px var(--font);cursor:pointer;white-space:nowrap}.theme-icon{font-size:14px;margin-right:5px}.version{font-size:8px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between}.version strong{color:var(--ink);letter-spacing:.04em}
@@ -12,9 +15,21 @@
 .empty-state{padding:45px 10px;text-align:center;color:var(--muted);font-size:12px}.empty-state strong{color:var(--ink)}.empty-state p{font-size:11px}.main-footer{display:flex;justify-content:space-between;gap:15px;padding-top:26px;color:var(--muted);font-size:9px}.main-footer strong{color:var(--ink);margin-left:5px}
 [hidden]{display:none!important}
 @media(max-width:1050px){:root{--sidebar:275px}.sidebar{padding:28px 23px 20px}.main-content{padding:48px 42px 26px}.feed-header{align-items:start;flex-direction:column}.search-box{width:100%}}
-@media(max-width:700px){.sidebar{display:none}.main-content{margin:0;padding:0 21px 25px}.mobile-header{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.mobile-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font:800 13px var(--display)}.mobile-brand img{width:29px;height:33px;object-fit:contain}.mobile-theme{font-size:16px;padding:5px 9px}.feed-header{padding:36px 0 25px;gap:20px}.feed-header h2{font-size:34px}.feed-header p{max-width:350px}.section-heading{align-items:start;gap:8px;flex-direction:column}.section-heading>div{gap:10px}.section-note{padding-left:31px}.service-row{grid-template-columns:32px minmax(0,1fr) 18px 26px;gap:10px;min-height:70px}.row-meta{display:none}.service-main strong{font-size:12px}.service-main small{font-size:9px}.main-footer{flex-direction:column;gap:8px;padding-top:20px}}
+@media(max-width:700px){.sidebar{display:none}.main-content{margin:0;padding:0 21px 25px}.mobile-header{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.mobile-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font:800 13px var(--display)}.mobile-brand img{width:34px;height:35px;object-fit:contain;border-radius:5px}.mobile-brand strong{font:400 clamp(22px,6vw,28px)/1 var(--display);letter-spacing:-.055em}.mobile-theme{font-size:16px;padding:5px 9px}.feed-header{padding:36px 0 25px;gap:20px}.feed-header h2{font-size:34px}.feed-header p{max-width:350px}.section-heading{align-items:start;gap:8px;flex-direction:column}.section-heading>div{gap:10px}.section-note{padding-left:31px}.service-row{grid-template-columns:32px minmax(0,1fr) 18px 26px;gap:10px;min-height:70px}.row-meta{display:none}.service-main strong{font-size:12px}.service-main small{font-size:9px}.main-footer{flex-direction:column;gap:8px;padding-top:20px}}
 @media(max-width:380px){.main-content{padding-left:15px;padding-right:15px}.service-row{gap:8px}.service-favicon{width:29px;height:29px}.favorite-button{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
 /* Link externo de ramais na navegação lateral */
 .nav-external{text-decoration:none}.nav-external .nav-count{font-size:12px}
+
+/* Marca FUNSAÚDE em destaque, inspirada na tipografia pesada da referência Alara */
+.brand strong,
+.mobile-brand strong {
+  font-family: 'Archivo Black', 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.055em;
+}
+@media (max-width: 700px) {
+  .mobile-brand { gap: 10px; }
+  .mobile-brand img { width: 34px; height: 35px; flex: 0 0 34px; }
+}
