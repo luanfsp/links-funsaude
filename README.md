@@ -12,7 +12,7 @@ O Portal FUNSAÚDE reúne em uma única página os principais atalhos utilizados
 
 As versões estão listadas da mais recente para a mais antiga.
 
-### [3.2.1] - 2026-11-30
+### [3.2.2] - 2026-11-30
 
 - Corrigida a classificação do SCPI9: removida a indicação de acesso restrito à rede interna.
 - Restaurado o atalho direto para o SCPI9 usando o endereço informado: `http://172.30.3.33:8087/scpi9/`.
@@ -23,6 +23,12 @@ As versões estão listadas da mais recente para a mais antiga.
 - Atualizada a tipografia do nome FUNSAÚDE para Archivo Black, aproximando o peso visual da referência enviada.
 - Ampliado o nome FUNSAÚDE no cabeçalho lateral e no cabeçalho móvel.
 - Posicionado o emblema oficial ao lado do nome, em arquivo separado para não repetir a marca completa em tamanho reduzido.
+
+### [3.2.2] - 2026-11-30
+
+- Simplificado o cabeçalho: removidos o emblema, o subtítulo e os textos introdutórios da lateral.
+- Mantido somente o nome `FUNSAUDE`, em caixa alta e com a fonte Gasoek One.
+- Ajustado o nome para não utilizar acento, conforme solicitado.
 
 ### [3.1.0] - 2026-11-30
 
